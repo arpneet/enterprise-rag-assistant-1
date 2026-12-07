@@ -7,4 +7,6 @@ python-docx
 google-genai
 python-multipart
 python-dotenv
+requests
+httpx
 pytest
