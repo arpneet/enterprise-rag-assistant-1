@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+streamlit
+chromadb
+pypdf
+python-docx
+google-genai
+python-multipart
+python-dotenv
+pytest
